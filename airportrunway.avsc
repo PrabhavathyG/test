@@ -1,0 +1,343 @@
+{
+    "type": "record",
+    "name": "Runway",
+    "namespace": "com.cirium.sky.laminar.ai.parquet.avro.model",
+    "fields": [
+        {
+            "name": "identifier",
+            "type": [
+                "null",
+                "string"
+            ],
+            "default": null,
+            "doc": "The UUID or unique identifier of the runway pair."
+        },
+        {
+            "name": "effective_at_utc",
+            "type": [
+                "null",
+                {
+                    "type": "long",
+                    "logicalType": "local-timestamp-millis"
+                }
+            ],
+            "default": null,
+            "doc": "The effective date of the runway."
+        },
+        {
+            "name": "designator",
+            "type": [
+                "null",
+                "string"
+            ],
+            "default": null,
+            "doc": "The name of the runway."
+        },
+        {
+            "name": "nominal_width_ft",
+            "type": [
+                "null",
+                "double"
+            ],
+            "default": null,
+            "doc": "The width of the runway in feet."
+        },
+        {
+            "name": "nominal_length_ft",
+            "type": [
+                "null",
+                "double"
+            ],
+            "default": null,
+            "doc": "The length of the runway in feet."
+        },
+        {
+            "name": "associated_airport_heliport_href",
+            "type": [
+                "null",
+                "string"
+            ],
+            "default": null,
+            "doc": "The UUID or unique identifier of Airport Heliport."
+        },
+        {
+            "name": "associated_airport_heliport_designator",
+            "type": [
+                "null",
+                "string"
+            ],
+            "default": null,
+            "doc": "The airport heliport designator of the runway."
+        },
+        {
+            "name": "associated_airport_heliport_designator_iata",
+            "type": [
+                "null",
+                "string"
+            ],
+            "default": null,
+            "doc": "The airport heliport designator IATA of the runway."
+        },
+        {
+            "name": "associated_airport_heliport_location_indicator_icao",
+            "type": [
+                "null",
+                "string"
+            ],
+            "default": null,
+            "doc": "The airport heliport designator ICAO of the runway."
+        },
+        {
+            "name": "direction_one_designator",
+            "type": [
+                "null",
+                "string"
+            ],
+            "default": null,
+            "doc": "The designator of the runway direction."
+        },
+        {
+            "name": "direction_one_magnetic_bearing",
+            "type": [
+                "null",
+                "double"
+            ],
+            "default": null,
+            "doc": "The magnetic bearing of the runway direction."
+        },
+        {
+            "name": "direction_one_true_bearing",
+            "type": [
+                "null",
+                "double"
+            ],
+            "default": null,
+            "doc": "The true bearing of the runway direction."
+        },
+        {
+            "name": "direction_one_threshold_location",
+            "type": [
+                "null",
+                "string"
+            ],
+            "default": null,
+            "doc": "The threshold location of the runway direction."
+        },
+        {
+            "name": "direction_two_designator",
+            "type": [
+                "null",
+                "string"
+            ],
+            "default": null,
+            "doc": "The designator of the runway direction."
+        },
+        {
+            "name": "direction_two_magnetic_bearing",
+            "type": [
+                "null",
+                "double"
+            ],
+            "default": null,
+            "doc": "The magnetic bearing of the runway direction."
+        },
+        {
+            "name": "direction_two_true_bearing",
+            "type": [
+                "null",
+                "double"
+            ],
+            "default": null,
+            "doc": "The true bearing of the runway direction."
+        },
+        {
+            "name": "direction_two_threshold_location",
+            "type": [
+                "null",
+                "string"
+            ],
+            "default": null,
+            "doc": "The threshold location of the runway direction."
+        },
+        {
+            "name": "area_geometry",
+            "type": [
+                "null",
+                "string"
+            ],
+            "default": null,
+            "doc": "The surface type of the runway."
+        },
+        {
+            "name": "direction_one_threshold_crossing_height_indicator",
+            "type": [
+                "null",
+                "string"
+            ],
+            "default": null,
+            "doc": "TCH is the height at which an aircraft is expected to cross when approaching the 'forward' direction of the runway."
+        },
+        {
+            "name": "direction_one_aid1_identifier",
+            "type": [
+                "null",
+                "string"
+            ],
+            "default": null,
+            "doc": "The identifier of the first landing aid associated with the 'forward' direction of the runway."
+        },
+        {
+            "name": "direction_one_aid1_class",
+            "type": [
+                "null",
+                "string"
+            ],
+            "default": null,
+            "doc": "The type or classification of the primary landing aid installed at the 'forward' direction of the runway."
+        },
+        {
+            "name": "direction_one_aid2_identifier",
+            "type": [
+                "null",
+                "string"
+            ],
+            "default": null,
+            "doc": "The identifier of the second landing aid associated with the 'forward' direction of the runway."
+        },
+        {
+            "name": "direction_one_aid2_class",
+            "type": [
+                "null",
+                "string"
+            ],
+            "default": null,
+            "doc": "The type or classification of the second landing aid installed at the 'forward' direction of the runway."
+        },
+        {
+            "name": "direction_one_stopway_length_ft",
+            "type": [
+                "null",
+                "double"
+            ],
+            "default": null,
+            "doc": "The length of the stopway associated with 'forward' direction of the runway in feet."
+        },
+        {
+            "name": "direction_one_gradient",
+            "type": [
+                "null",
+                "double"
+            ],
+            "default": null,
+            "doc": "Indicates the longitudinal gradient (slope) of the 'forward' direction of the runway. Positive values indicate an uphill slope; negative values indicate downhill."
+        },
+        {
+            "name": "direction_one_displaced_threshold_distance_ft",
+            "type": [
+                "null",
+                "double"
+            ],
+            "default": null,
+            "doc": "The distance in feet, that the threshold of the runway is displaced from the beginning of the pavement in the direction of Direction One."
+        },
+        {
+            "name": "direction_one_runway_description",
+            "type": [
+                "null",
+                "string"
+            ],
+            "default": null,
+            "doc": "A textual description of the forward direction of the runway, which may include surface type, lighting, markings, or other operational notes."
+        },
+        {
+            "name": "direction_two_threshold_crossing_height_indicator",
+            "type": [
+                "null",
+                "string"
+            ],
+            "default": null,
+            "doc": "TCH is the height at which an aircraft is expected to cross when approaching the 'reverse' direction of the runway."
+        },
+        {
+            "name": "direction_two_aid1_identifier",
+            "type": [
+                "null",
+                "string"
+            ],
+            "default": null,
+            "doc": "The identifier of the first landing aid associated with the 'reverse' direction of the runway."
+        },
+        {
+            "name": "direction_two_aid1_class",
+            "type": [
+                "null",
+                "string"
+            ],
+            "default": null,
+            "doc": "The type or classification of the primary landing aid installed at the 'reverse' direction of the runway."
+        },
+        {
+            "name": "direction_two_aid2_identifier",
+            "type": [
+                "null",
+                "string"
+            ],
+            "default": null,
+            "doc": "The identifier of the second landing aid associated with the 'reverse' direction of the runway."
+        },
+        {
+            "name": "direction_two_aid2_class",
+            "type": [
+                "null",
+                "string"
+            ],
+            "default": null,
+            "doc": "The type or classification of the second landing aid installed at the 'reverse' direction of the runway."
+        },
+        {
+            "name": "direction_two_stopway_length_ft",
+            "type": [
+                "null",
+                "double"
+            ],
+            "default": null,
+            "doc": "The length of the stopway associated with 'reverse' direction of the runway in feet."
+        },
+        {
+            "name": "direction_two_gradient",
+            "type": [
+                "null",
+                "double"
+            ],
+            "default": null,
+            "doc": "Indicates the longitudinal gradient (slope) of the 'reverse' direction of the runway. Positive values indicate an uphill slope; negative values indicate downhill."
+        },
+        {
+            "name": "direction_two_displaced_threshold_distance_ft",
+            "type": [
+                "null",
+                "double"
+            ],
+            "default": null,
+            "doc": "The distance in feet, that the threshold of the runway is displaced from the beginning of the pavement in the direction of Direction Two."
+        },
+        {
+            "name": "direction_two_runway_description",
+            "type": [
+                "null",
+                "string"
+            ],
+            "default": null,
+            "doc": "A textual description of the reverse direction of the runway, which may include surface type, lighting, markings, or other operational notes."
+        },
+        {
+            "name": "airac_date",
+            "type": {
+                "type": "int",
+                "logicalType": "date"
+            },
+            "doc": "The AIRAC cycle at which this information is published [YYYY-M-D]"
+
+        }
+    ]
+}
